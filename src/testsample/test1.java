@@ -11,7 +11,7 @@ public class test1 {
 	public static void main(String[] args) {
 		String a = "kavalapatu";
 		List <Integer> b = Arrays.asList(1,2,3,4);
-		if("aeiou"=="saer")
-			System.out.println();
+		if("aeiou".indexOf(a.charOf(1))==-1)
+			System.out.println("not an vowel");
 		}
 }
